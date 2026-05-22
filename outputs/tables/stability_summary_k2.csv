@@ -1,0 +1,4 @@
+condition,mean_ari,std_ari,min_ari,max_ari
+EFA (data variability only),0.9755,0.032,0.8593,0.9975
+AE fixed seed (data variability only),0.7026,0.0948,0.4683,0.8252
+AE varying seed (data + training noise),0.6807,0.1435,0.3632,0.9105

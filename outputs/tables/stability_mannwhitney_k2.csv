@@ -1,0 +1,4 @@
+Comparison,U,p (one-sided),r (effect size),Significant (alpha=0.05)
+EFA vs AE fixed seed,900.0,0.0,1.0,yes
+EFA vs AE varying seed,895.0,0.0,0.9889,yes
+AE fixed vs AE varying,493.0,0.264891,0.0956,no

@@ -1,0 +1,4 @@
+Condition,N iter,Mean ARI,SD,95% CI low,95% CI high
+EFA (data only),30,0.9755,0.0315,0.963,0.9853
+AE fixed seed (data only),30,0.7026,0.0932,0.6685,0.7344
+AE varying seed (data+train),30,0.6807,0.1411,0.6295,0.7302

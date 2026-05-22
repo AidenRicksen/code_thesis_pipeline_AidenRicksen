@@ -1,0 +1,21 @@
+# Core data science
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# EFA
+factor_analyzer>=0.5
+
+# Machine learning / clustering
+scikit-learn>=1.4,<1.6   # factor_analyzer 0.5.1 incompatible with sklearn>=1.6 (renamed force_all_finite)
+
+# Deep learning (autoencoder)
+torch>=2.2
+
+# Notebook
+jupyter>=1.0
+ipykernel>=6.0
